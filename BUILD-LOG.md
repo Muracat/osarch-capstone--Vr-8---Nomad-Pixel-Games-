@@ -1,1 +1,12 @@
+# Build log
 
+Who did what, week by week, for all three of us. Every line must match a commit in the history (`git log --author="<name>"`). Write it at the end of each week, not at the end of the project.
+
+| Week | Dates | Dinmukhamed Muratbek | Shaikenova Amira | Kelis Ayganym |
+|---|---|---|---|---|
+| 10 | 7–13 Dec | Created the repository and its structure; architecture.md | Created Decision log - Nomad Pixel Games but Muracat add it in repository |  |
+| 11 | 14–20 Dec | | | |
+| 12 | 21–27 Dec | | | |
+| 13 | 28 Dec – 3 Jan | | | |
+| 14 | 4–10 Jan | | | |
+| 15 | 11–17 Jan | swap test | swap test | swap test |
