@@ -4,7 +4,7 @@ Who did what, week by week, for all three of us. Every line must match a commit 
 
 | Week | Dates | Dinmukhamed Muratbek | Shaikenova Amira | Kelis Ayganym |
 |---|---|---|---|---|
-| 10 | 7–13 Dec | Created the repository and its structure; architecture.md | Created Decision log - Nomad Pixel Games but Muracat add it in repository |  |
+| 10 | 7–13 Dec | Created the repository and its structure; architecture.md | Network testing and evidence | Created Decision log - Nomad Pixel Games but Muracat add it in repository |
 | 11 | 14–20 Dec | | | |
 | 12 | 21–27 Dec | | | |
 | 13 | 28 Dec – 3 Jan | | | |
