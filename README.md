@@ -49,4 +49,4 @@ IFT 103 · Operating System Architecture · Capstone, week 16 (18–21 January)
 
 ## AI use
 
-Claud AI: repository setup
+Claude AI: repository setup
