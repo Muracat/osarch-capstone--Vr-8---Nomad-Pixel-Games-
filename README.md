@@ -4,6 +4,12 @@ IFT 103 · Operating System Architecture · Capstone, week 16 (18–21 January)
 
 **Team:** Dinmukhamed Muratbek · Shaikenova Amira · Kelis Ayganym
 
+**Client:** Dina A., producer, Nomad Pixel Games — 12 people: 5 programmers, 4 artists, 2 testers, 1 producer.
+
+> "We need one place for our big files, and the PCs must stop filling up with junk."
+
+**Special requirement:** a file server for large assets on the Linux node, and a nightly clean-up of build caches and temporary files, with a report.
+
 ## Who does what
 
 | Member | Responsibilities |
@@ -11,12 +17,6 @@ IFT 103 · Operating System Architecture · Capstone, week 16 (18–21 January)
 | Dinmukhamed Muratbek | Repository, architecture.md, Linux node (srv-assets) |
 | Shaikenova Amira | Windows node, network testing, evidence, runbooks |
 | Kelis Ayganym | Decision log (decisions.md) |
-
-**Client:** Dina A., producer, Nomad Pixel Games — 12 people: 5 programmers, 4 artists, 2 testers, 1 producer.
-
-> "We need one place for our big files, and the PCs must stop filling up with junk."
-
-**Special requirement:** a file server for large assets on the Linux node, and a nightly clean-up of build caches and temporary files, with a report.
 
 ## Where everything is
 
