@@ -26,7 +26,7 @@ IFT 103 · Operating System Architecture · Capstone, week 16 (18–21 January)
 
 | Milestone | Due | Content | Status |
 |---|---|---|---|
-| 1 | Sun 13 Dec | repository structure · architecture.md with a first diagram · 2 decisions · both nodes ping each other | in progress |
+| 1 | Sun 13 Dec | repository structure · architecture.md with a first diagram · 2 decisions · both nodes ping each other | completed |
 | 2 | Sun 27 Dec | onboarding in both shells · inventory · hardware-standard.md | - |
 | 3 | Sun 10 Jan | scheduled job runs by itself · 3 runbooks · deployment walkthrough · build log | - |
 
