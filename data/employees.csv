@@ -1,0 +1,13 @@
+username,fullname,department,role,groups
+alex,Alex Morgan,Development,Programmer,programmers
+daniel,Daniel Kim,Development,Programmer,programmers
+sarah,Sarah Lee,Development,Programmer,programmers
+mark,Mark Wilson,Development,Programmer,programmers
+james,James Brown,Development,Programmer,programmers
+emma,Emma Davis,Art,Artist,artists
+olivia,Olivia Taylor,Art,Artist,artists
+sophia,Sophia White,Art,Artist,artists
+mia,Mia Anderson,Art,Artist,artists
+noah,Noah Martin,Testing,Tester,testers
+liam,Liam Thomas,Testing,Tester,testers
+dina,Dina Adams,Management,Producer,producers
