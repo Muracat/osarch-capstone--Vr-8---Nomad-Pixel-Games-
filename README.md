@@ -41,11 +41,12 @@ IFT 103 · Operating System Architecture · Capstone, week 16 (18–21 January)
 
 ## Two shells — which job goes where, and why
 
-*(Filled in Milestone 2, when the scripts exist. One line per script: which shell, and why that shell fits that job.)*
-
 | Script | Shell | Runs on | Why this shell |
 |---|---|---|---|
-| | | | |
+| [onboard-linux.sh](scripts/bash/onboard-linux.sh) | bash | `srv-assets` | Linux users, groups, folder rights and Samba accounts are managed with command-line tools (`useradd`, `install`, `smbpasswd`) that bash calls directly |
+| [onboard-windows.ps1](scripts/PowerShell/onboard-windows.ps1) | PowerShell | `ws-art-01` | Windows has built-in cmdlets for local accounts and groups (`New-LocalUser`, `Add-LocalGroupMember`); folder rights are set with `icacls` |
+| [inventory-linux.sh](scripts/bash/inventory-linux.sh) | bash | `srv-assets` | Hardware data comes from Linux tools and files (`lscpu`, `lsblk`, `/proc/meminfo`); it also joins the rows of both machines into [data/inventory.csv](data/inventory.csv) |
+| [inventory-windows.ps1](scripts/PowerShell/inventory-windows.ps1) | PowerShell | `ws-art-01` | `Get-CimInstance` reads Windows hardware data as objects, and `Export-Csv` writes them as a CSV row |
 
 ## AI use
 
