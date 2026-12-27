@@ -1,0 +1,55 @@
+role,machines,component,model,unit_price_kzt,qty_per_machine,per_machine_kzt,line_total_kzt,vendor,url,price_date
+programmer,5,CPU,"AMD Ryzen 9 9900X, AM5, OEM (12C/24T)",214990,1,214990,1074950,shop.kz,https://shop.kz/offer/protsessor-amd-ryzen-9-9900x-am5-oem/,2026-12-27
+programmer,5,CPU cooler,DeepCool AG400,9990,1,9990,49950,shop.kz,https://shop.kz/offer/kuler-deepcool-ag400/,2026-12-27
+programmer,5,Motherboard,"Gigabyte B650M D3HP (REV1.3), AM5, mATX",82990,1,82990,414950,shop.kz,https://shop.kz/offer/materinskaya-plata-gigabyte-b650m-d3hp-rev1-3-am5/,2026-12-27
+programmer,5,Memory,"G.SKILL Trident Z5 DDR5-6000, 64 GB (2 x 32), F5-6000J3238G32GX2-TZ5K",739990,1,739990,3699950,shop.kz,https://shop.kz/offer/ddr-5-dimm-64-gb-6000-mhz-g-skill-trident-z5-2x-32-gb-kit-black-box-f5-6000j3238g32gx2-tz5k/,2026-12-27
+programmer,5,SSD,"Kingston NV3 2 TB, M.2, PCIe 4.0",165990,1,165990,829950,shop.kz,https://shop.kz/offer/ssd-nakopitel-2-tb-kingston-nv3-m-2-pcie-4-0/,2026-12-27
+programmer,5,Graphics card,"Palit RTX 5060 Ti Dual OC, 8 GB",336690,1,336690,1683450,shop.kz,https://shop.kz/offer/videokarta-palit-rtx-5060-ti-dual-oc-8-gb-geforse-rtx-5060-ti/,2026-12-27
+programmer,5,Power supply,"MSI MAG A650BN, 650 W",24990,1,24990,124950,shop.kz,https://shop.kz/offer/blok-pitaniya-atx-650-w-msi-mag-a650bn/,2026-12-27
+programmer,5,Case,"Ocypus Gamma C50 BK, mATX",12590,1,12590,62950,shop.kz,https://shop.kz/offer/korpus-ocypus-gamma-c50-bk-black/,2026-12-27
+programmer,5,Monitor,"AOC Q27B36X, 27"", 2560x1440",87590,1,87590,437950,shop.kz,https://shop.kz/offer/monitor-27-aoc-q27b36x-black/,2026-12-27
+programmer,5,Operating system,"Windows 11 Professional 64-bit, DVD (OEM)",102990,1,102990,514950,shop.kz,https://shop.kz/offer/microsoft-windows-11-professional-64-bit-dvd/,2026-12-27
+programmer,5,Keyboard + mouse,"Logitech MK120, USB",8990,1,8990,44950,shop.kz,https://shop.kz/offer/klaviatura-logitech-mk120-black-usb-mysh/,2026-12-27
+artist,4,CPU,"AMD Ryzen 7 7700, AM5, OEM (8C/16T)",98990,1,98990,395960,shop.kz,https://shop.kz/offer/protsessor-amd-ryzen-7-7700-am5-oem/,2026-12-27
+artist,4,CPU cooler,DeepCool AG400,9990,1,9990,39960,shop.kz,https://shop.kz/offer/kuler-deepcool-ag400/,2026-12-27
+artist,4,Motherboard,"Gigabyte B650M D3HP (REV1.3), AM5, mATX",82990,1,82990,331960,shop.kz,https://shop.kz/offer/materinskaya-plata-gigabyte-b650m-d3hp-rev1-3-am5/,2026-12-27
+artist,4,Memory,"AMD Radeon R7 Gamer DDR5-6000, 32 GB (2 x 16), R7S532G6000U1K",329990,1,329990,1319960,shop.kz,https://shop.kz/offer/ddr-5-dimm-32-gb-6000-mhz-amd-radeon-r7-gamer-2x-16-gb-kit-box-r7s532g6000u1k/,2026-12-27
+artist,4,SSD,"Kingston NV3 2 TB, M.2, PCIe 4.0",165990,1,165990,663960,shop.kz,https://shop.kz/offer/ssd-nakopitel-2-tb-kingston-nv3-m-2-pcie-4-0/,2026-12-27
+artist,4,Graphics card,"Palit RTX 5060 Ti Infinity 3, 16 GB",499990,1,499990,1999960,shop.kz,https://shop.kz/offer/videokarta-palit-rtx-5060-ti-infinity-3-16-gb-geforse-rtx-5060-ti/,2026-12-27
+artist,4,Power supply,"MSI MAG A650BN, 650 W",24990,1,24990,99960,shop.kz,https://shop.kz/offer/blok-pitaniya-atx-650-w-msi-mag-a650bn/,2026-12-27
+artist,4,Case,"Ocypus Gamma C50 BK, mATX",12590,1,12590,50360,shop.kz,https://shop.kz/offer/korpus-ocypus-gamma-c50-bk-black/,2026-12-27
+artist,4,Monitor,"ASUS ProArt PA278CGV, 27"", 2560x1440, calibrated",286990,1,286990,1147960,shop.kz,https://shop.kz/offer/monitor-27-asus-pa278cgv-black-gray/,2026-12-27
+artist,4,Operating system,"Windows 11 Professional 64-bit, DVD (OEM)",102990,1,102990,411960,shop.kz,https://shop.kz/offer/microsoft-windows-11-professional-64-bit-dvd/,2026-12-27
+artist,4,Keyboard + mouse,"Logitech MK120, USB",8990,1,8990,35960,shop.kz,https://shop.kz/offer/klaviatura-logitech-mk120-black-usb-mysh/,2026-12-27
+tester,2,CPU,"AMD Ryzen 7 7700, AM5, OEM (8C/16T)",98990,1,98990,197980,shop.kz,https://shop.kz/offer/protsessor-amd-ryzen-7-7700-am5-oem/,2026-12-27
+tester,2,CPU cooler,DeepCool AG400,9990,1,9990,19980,shop.kz,https://shop.kz/offer/kuler-deepcool-ag400/,2026-12-27
+tester,2,Motherboard,"Gigabyte B650M D3HP (REV1.3), AM5, mATX",82990,1,82990,165980,shop.kz,https://shop.kz/offer/materinskaya-plata-gigabyte-b650m-d3hp-rev1-3-am5/,2026-12-27
+tester,2,Memory,"AMD Radeon R7 Gamer DDR5-6000, 32 GB (2 x 16), R7S532G6000U1K",329990,1,329990,659980,shop.kz,https://shop.kz/offer/ddr-5-dimm-32-gb-6000-mhz-amd-radeon-r7-gamer-2x-16-gb-kit-box-r7s532g6000u1k/,2026-12-27
+tester,2,SSD,"Kingston NV3 1 TB, M.2, PCIe 4.0",84990,1,84990,169980,shop.kz,https://shop.kz/offer/ssd-nakopitel-1-tb-kingston-nv3-m-2-pcie-4-0/,2026-12-27
+tester,2,Graphics card,"Palit RTX 5060 Ti Dual OC, 8 GB",336690,1,336690,673380,shop.kz,https://shop.kz/offer/videokarta-palit-rtx-5060-ti-dual-oc-8-gb-geforse-rtx-5060-ti/,2026-12-27
+tester,2,Power supply,"MSI MAG A650BN, 650 W",24990,1,24990,49980,shop.kz,https://shop.kz/offer/blok-pitaniya-atx-650-w-msi-mag-a650bn/,2026-12-27
+tester,2,Case,"Ocypus Gamma C50 BK, mATX",12590,1,12590,25180,shop.kz,https://shop.kz/offer/korpus-ocypus-gamma-c50-bk-black/,2026-12-27
+tester,2,Monitor,"Philips 24E1N1200A, 23.8"", Full HD",51990,1,51990,103980,shop.kz,https://shop.kz/offer/monitor-23-8-philips-24e1n1200a-01-black/,2026-12-27
+tester,2,Operating system,"Windows 11 Professional 64-bit, DVD (OEM)",102990,1,102990,205980,shop.kz,https://shop.kz/offer/microsoft-windows-11-professional-64-bit-dvd/,2026-12-27
+tester,2,Keyboard + mouse,"Logitech MK120, USB",8990,1,8990,17980,shop.kz,https://shop.kz/offer/klaviatura-logitech-mk120-black-usb-mysh/,2026-12-27
+producer,1,CPU,"AMD Ryzen 5 8500G, AM5, OEM (6C/12T, Radeon 740M)",62390,1,62390,62390,shop.kz,https://shop.kz/offer/protsessor-amd-ryzen-5-8500g-am5-oem/,2026-12-27
+producer,1,CPU cooler,DeepCool AG400,9990,1,9990,9990,shop.kz,https://shop.kz/offer/kuler-deepcool-ag400/,2026-12-27
+producer,1,Motherboard,"Gigabyte B650M D3HP (REV1.3), AM5, mATX",82990,1,82990,82990,shop.kz,https://shop.kz/offer/materinskaya-plata-gigabyte-b650m-d3hp-rev1-3-am5/,2026-12-27
+producer,1,Memory,"AMD Radeon R5 DDR5-5200, 16 GB (1 x 16), R5516G5200U1S-U",122990,1,122990,122990,shop.kz,https://shop.kz/offer/ddr-5-dimm-16-gb-5200-mhz-amd-radeon-r5-entertainment-series-box-r5516g5200u1s-u/,2026-12-27
+producer,1,SSD,"Kingston NV3 1 TB, M.2, PCIe 4.0",84990,1,84990,84990,shop.kz,https://shop.kz/offer/ssd-nakopitel-1-tb-kingston-nv3-m-2-pcie-4-0/,2026-12-27
+producer,1,Power supply,"MSI MAG A650BN, 650 W",24990,1,24990,24990,shop.kz,https://shop.kz/offer/blok-pitaniya-atx-650-w-msi-mag-a650bn/,2026-12-27
+producer,1,Case,"Ocypus Gamma C50 BK, mATX",12590,1,12590,12590,shop.kz,https://shop.kz/offer/korpus-ocypus-gamma-c50-bk-black/,2026-12-27
+producer,1,Monitor,"Philips 24E1N1200A, 23.8"", Full HD",51990,1,51990,51990,shop.kz,https://shop.kz/offer/monitor-23-8-philips-24e1n1200a-01-black/,2026-12-27
+producer,1,Operating system,"Windows 11 Professional 64-bit, DVD (OEM)",102990,1,102990,102990,shop.kz,https://shop.kz/offer/microsoft-windows-11-professional-64-bit-dvd/,2026-12-27
+producer,1,Keyboard + mouse,"Logitech MK120, USB",8990,1,8990,8990,shop.kz,https://shop.kz/offer/klaviatura-logitech-mk120-black-usb-mysh/,2026-12-27
+file server,1,CPU,"AMD Ryzen 5 8500G, AM5, OEM (6C/12T, Radeon 740M)",62390,1,62390,62390,shop.kz,https://shop.kz/offer/protsessor-amd-ryzen-5-8500g-am5-oem/,2026-12-27
+file server,1,CPU cooler,DeepCool AG400,9990,1,9990,9990,shop.kz,https://shop.kz/offer/kuler-deepcool-ag400/,2026-12-27
+file server,1,Motherboard,"Gigabyte B650M D3HP (REV1.3), AM5, mATX",82990,1,82990,82990,shop.kz,https://shop.kz/offer/materinskaya-plata-gigabyte-b650m-d3hp-rev1-3-am5/,2026-12-27
+file server,1,Memory,"AMD Radeon R5 DDR5-5200, 16 GB (1 x 16), R5516G5200U1S-U",122990,1,122990,122990,shop.kz,https://shop.kz/offer/ddr-5-dimm-16-gb-5200-mhz-amd-radeon-r5-entertainment-series-box-r5516g5200u1s-u/,2026-12-27
+file server,1,SSD,"Kingston NV3 1 TB, M.2, PCIe 4.0",84990,1,84990,84990,shop.kz,https://shop.kz/offer/ssd-nakopitel-1-tb-kingston-nv3-m-2-pcie-4-0/,2026-12-27
+file server,1,Hard disk,"Seagate IronWolf NAS 8 TB, ST8000VN002",240990,2,481980,481980,shop.kz,https://shop.kz/offer/zhestkiy-disk-hdd-8-tb-seagate-ironwolf-nas-st8000vn002-3-5-256-mb-sata-iii/,2026-12-27
+file server,1,Power supply,"MSI MAG A650BN, 650 W",24990,1,24990,24990,shop.kz,https://shop.kz/offer/blok-pitaniya-atx-650-w-msi-mag-a650bn/,2026-12-27
+file server,1,Case,"DeepCool CC560 V2, two 3.5"" bays",26890,1,26890,26890,shop.kz,https://shop.kz/offer/korpus-deepcool-cc560-v2-black/,2026-12-27
+network and power,1,Network switch,"TP-Link SG1016D V13.0, 16 x 1 Gbit/s",47990,1,47990,47990,shop.kz,https://shop.kz/offer/switch-16-port-tp-link-sg1016d-v13-0/,2026-12-27
+network and power,1,UPS,APC Easy UPS BVX1200LI-GR,79200,1,79200,79200,shop.kz,https://shop.kz/offer/ups-apc-easy-bvx1200li-gr/,2026-12-27
+TOTAL,,,,,,,19316590,,,2026-12-27
