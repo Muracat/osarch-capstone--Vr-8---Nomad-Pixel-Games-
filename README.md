@@ -2,7 +2,7 @@
 
 IFT 103 · Operating System Architecture · Capstone, week 16 (18–21 January)
 
-**Team:** Dinmukhamed Muratbek · Shaikenova Amira · Kelis Ayganym
+**Team:** Dinmukhamed Muratbek · Shaikenova Amira · Kelis Aiganym
 
 **Client:** Dina A., producer, Nomad Pixel Games — 12 people: 5 programmers, 4 artists, 2 testers, 1 producer.
 
