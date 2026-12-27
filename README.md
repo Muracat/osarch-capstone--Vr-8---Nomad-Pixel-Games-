@@ -16,7 +16,7 @@ IFT 103 · Operating System Architecture · Capstone, week 16 (18–21 January)
 |---|---|
 | Dinmukhamed Muratbek | Repository, architecture.md, Linux node (srv-assets) |
 | Shaikenova Amira | Windows node, network testing, evidence, runbooks |
-| Kelis Ayganym | Decision log (decisions.md) |
+| Kelis Aiganym | Decision log (decisions.md) |
 
 ## Where everything is
 
