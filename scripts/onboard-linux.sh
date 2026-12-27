@@ -1,5 +1,5 @@
 #!/bin/bash
-Nomad Pixel Games - Linux Onboarding
+#Nomad Pixel Games - Linux Onboarding
 set -e
 SCRIPT_DIR="(cd "(dirname "$0")" && pwd)"
 CSV_PATH="$SCRIPT_DIR/../data/employees.csv"
