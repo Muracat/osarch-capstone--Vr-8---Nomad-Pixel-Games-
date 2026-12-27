@@ -24,7 +24,7 @@ IFT 103 · Operating System Architecture · Capstone, week 16 (18–21 January)
 |---|---|
 | Network, nodes, diagram | [docs/architecture.md](docs/architecture.md) |
 | Every choice we made, with alternatives and cost | [docs/decisions.md](docs/decisions.md) |
-| What the company buys, prices in KZT | [docs/hardware-standard.md](docs/hardware-standard.md) *(Milestone 2)* |
+| What the company buys, prices in KZT | [docs/hardware-standard.md](docs/hardware-standard.md) |
 | Onboarding, inventory, scheduled jobs | [scripts/](scripts/) *(Milestones 2–3)* |
 | The three most likely failures and how to fix them | [runbooks/](runbooks/) *(Milestone 3)* |
 | From an empty laptop to the working environment | [evidence/deployment-walkthrough.md](evidence/deployment-walkthrough.md) |
@@ -44,6 +44,7 @@ IFT 103 · Operating System Architecture · Capstone, week 16 (18–21 January)
 | Script | Shell | Runs on | Why this shell |
 |---|---|---|---|
 | [onboard-linux.sh](scripts/bash/onboard-linux.sh) | bash | `srv-assets` | Linux users, groups, folder rights and Samba accounts are managed with command-line tools (`useradd`, `install`, `smbpasswd`) that bash calls directly |
-| [onboard-windows.ps1](scripts/PowerShell/onboard-windows.ps1) | PowerShell | `ws-art-01` | Windows has built-in cmdlets for local accounts and groups (`New-LocalUser`, `Add-LocalGroupMember`); folder rights are set with `icacls` |
+| [onboard-windows.ps1](scripts/powershell/onboard-windows.ps1) | PowerShell | `ws-art-01` | Windows has built-in cmdlets for local accounts and groups (`New-LocalUser`, `Add-LocalGroupMember`); folder rights are set with `icacls` |
 | [inventory-linux.sh](scripts/bash/inventory-linux.sh) | bash | `srv-assets` | Hardware data comes from Linux tools and files (`lscpu`, `lsblk`, `/proc/meminfo`); it also joins the rows of both machines into [data/inventory.csv](data/inventory.csv) |
-| [inventory-windows.ps1](scripts/PowerShell/inventory-windows.ps1) | PowerShell | `ws-art-01` | `Get-CimInstance` reads Windows hardware data as objects, and `Export-Csv` writes them as a CSV row |
+| [inventory-windows.ps1](scripts/powershell/inventory-windows.ps1) | PowerShell | `ws-art-01` | `Get-CimInstance` reads Windows hardware data as objects, and `Export-Csv` writes them as a CSV row |
+
