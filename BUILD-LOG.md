@@ -2,7 +2,7 @@
 
 Who did what, week by week, for all three of us. Every line must match a commit in the history (`git log --author="<name>"`). Write it at the end of each week, not at the end of the project.
 
-| Week | Dates | Dinmukhamed Muratbek | Shaikenova Amira | Kelis Ayganym |
+| Week | Dates | Dinmukhamed Muratbek | Shaikenova Amira | Kelis Aiganym |
 |---|---|---|---|---|
 | 10 | 7–13 Dec | Created the repository and its structure; architecture.md | Network testing and evidence | Created Decision log - Nomad Pixel Games but Muracat add it in repository |
 | 11 | 14–20 Dec | | | |
