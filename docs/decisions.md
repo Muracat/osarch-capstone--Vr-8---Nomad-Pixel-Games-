@@ -6,7 +6,7 @@ Every real choice: the options we looked at, what we chose, why, and what it cos
 
 ## D1 - The network between the nodes: VirtualBox NAT Network with static addresses
 
-**Decided by:** Dinmukhamed Muratbek , Shaikenova Amira , Kelis Ayganym · **Milestone:** 1
+**Decided by:** Dinmukhamed Muratbek , Shaikenova Amira , Kelis Aiganym · **Milestone:** 1
 
 **Problem.** The Windows workstation must reach the Linux file server, both need the internet for updates, and the setup must work the same on all three of our laptops (the swap test in week 15 and the defence happen on different machines and different Wi-Fi).
 
@@ -37,7 +37,7 @@ Every real choice: the options we looked at, what we chose, why, and what it cos
 
 ## D2 — How workstations will reach the big files: Samba (SMB) share on the Linux node
 
-**Decided by:** Dinmukhamed Muratbek , Shaikenova Amira , Kelis Ayganym · **Milestone:** 1 (decided now, built in Milestone 2–3)
+**Decided by:** Dinmukhamed Muratbek , Shaikenova Amira , Kelis Aiganym · **Milestone:** 1 (decided now, built in Milestone 2–3)
 
 **Problem.** The client wants "one place for our big files" on the Linux node. The people using it sit at Windows PCs (artists, testers) and work with large binary files (art, builds) by opening and saving them directly.
 
@@ -62,6 +62,85 @@ Every real choice: the options we looked at, what we chose, why, and what it cos
 
 ---
 
+## D3 — The gap in the client's request: nightly copies and a storage limit per person
+
+**Date:** 2026-12-27 · **Decided by:** proposed, waiting for all three of us · **Milestone:** 2 (decided now, built in Milestone 3)
+
+**Problem.** The client asked for one place for all big files. If that disk fails, the studio loses everything at once. Nothing stops one person from filling the disk for everyone. The client did not mention either risk.
+
+**Options considered**
+
+| Option | What it gives | Problem |
+|---|---|---|
+| Do nothing | no work, no cost | one failed disk stops the studio |
+| RAID 1 only | the share keeps working when one disk fails | a deleted or damaged file is gone from both disks |
+| **Nightly copy to a second disk + limit per person** | files from the last 7 nights can be restored; nobody can fill the disk alone | up to one day of work can be lost |
+| Cloud backup | survives fire and theft | about 6 TB to upload, a monthly fee |
+
+**Choice.** Every night the server copies `/srv/assets` to a second disk and keeps the last **7 nights**. Each person gets a limit of **500 GB**. The copies are **incremental**: a file that did not change is stored once.
+
+**Why.**
+- It protects from the two most likely losses: a failed disk and a file deleted by mistake.
+- Seven full copies of 6 TB do not fit on an 8 TB disk. Incremental copies leave about 2 TB for files changed during the week.
+- With limits, 12 x 500 GB = 6 TB, so the 8 TB data disk cannot be filled by the staff folders.
+
+**Cost.**
+- 240,990 KZT for the second disk (hardware-standard.md).
+- Admin time: a copy script, limits and a restore test in Milestone 3.
+- The second disk is in the same computer, so fire or theft still destroys both. An off-site copy is a later step.
+
+---
+
+## D4 — Which shell each job goes to: bash on Linux, PowerShell on Windows
+
+**Date:** 2026-12-27 · **Decided by:** proposed, waiting for all three of us · **Milestone:** 2
+
+**Problem.** Onboarding and inventory must run on two different systems. Accounts, folder rights and hardware data work differently on each.
+
+**Options considered**
+
+| Option | What it gives | Problem |
+|---|---|---|
+| bash on both | one language | on Windows it needs WSL, which does not manage Windows accounts directly |
+| PowerShell on both | one language | must be installed on the server; `New-LocalUser` exists only on Windows |
+| **The native shell on each node** | tools that are already installed | two scripts for each job |
+
+**Choice.** `scripts/bash/` for `srv-assets`, `scripts/powershell/` for `ws-art-01`. Both onboarding scripts read the same `data/employees.csv`.
+
+**Why.** Each system is managed with its own tools: `useradd` and `smbpasswd` on Linux, `New-LocalUser` and `icacls` on Windows. Nothing extra has to be installed for scripting.
+
+**Cost.**
+- 0 KZT.
+- Two scripts per job: a change in the rules must be made twice.
+- Onboarding is one command on each node, not one command for both.
+
+---
+
+## D5 — Hardware: one platform, different parts by role
+
+**Date:** 2026-12-27 · **Decided by:** proposed, waiting for all three of us · **Milestone:** 2
+
+**Problem.** Twelve people in four roles put different loads on a PC. The company needs a rule for what to buy.
+
+**Options considered**
+
+| Option | What it gives | Problem |
+|---|---|---|
+| The same PC for everyone | easy to order and repair | too weak for programmers and artists, or too expensive for the producer |
+| A different PC for each person | exact fit | no shared spare parts |
+| **One platform, CPU / memory / graphics card / SSD / monitor by role** | shared spare parts, money goes where the role needs it | someone must assemble the machines |
+
+**Choice.** AM5 platform with the same board, cooler and power supply in every machine. Builds and prices are in hardware-standard.md. The server, switch and UPS are bought first.
+
+**Why.** The bottleneck is different for each role, but the board, cooler and power supply can be the same.
+
+**Cost.**
+- 1,024,400 KZT for the server, switch and UPS; 19,316,590 KZT if all 12 PCs are replaced.
+- Assembly time, and a separate warranty for each part.
+- We did not price ready-made PCs, so we do not know the exact difference.
+
+---
+
 ## Template for the next decisions
 
 ```
@@ -74,5 +153,4 @@ Every real choice: the options we looked at, what we chose, why, and what it cos
 **Cost.** (KZT and/or admin time, and what we give up)
 ```
 
-Planned next: D3 — the gap in the client's request (backup of the asset share / storage limits per user), D4 — which shell each job goes to, D5 — the clean-up job: what is "junk", what is never deleted.
-
+Planned next: D6 — the clean-up job: what is "junk", what is never deleted (Milestone 3).
