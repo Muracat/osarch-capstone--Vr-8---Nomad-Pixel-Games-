@@ -63,7 +63,7 @@ It contains 12 employee records with the following information:
 - Department
 - Role
 - Group
-- 
+  
 The same CSV file is used by both onboarding scripts to keep employee
 information consistent across operating systems.
 
@@ -82,4 +82,36 @@ The Bash script:
 Run from the project root on the Linux node:
 
 ```bash
-sudo bash scripts/onboard-linux.sh
+sudo bash scripts/onboard-linux.sh 
+```
+### Windows Onboarding
+
+File: `scripts/onboard-windows.ps1`
+
+The PowerShell script:
+- Imports employee records from the CSV file.
+- Creates local groups and user accounts when needed.
+- Adds users to their assigned groups.
+- Creates personal directories under C:\Company\Users.
+- Configures directory access permissions using icacls.
+
+Run PowerShell as Administrator from the project root:
+
+```bash
+Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
+& ".\scripts\onboard-windows.ps1"
+```
+
+### Testing and Verification
+
+Both onboarding scripts were executed twice.
+
+The tests confirmed that:
+- All 12 employee records were processed.
+- Required groups and user accounts were handled.
+- Personal directories and permissions were configured.
+- Repeated execution did not create duplicate accounts or groups.
+- Both executions completed successfully.
+  
+The scripts are designed to be idempotent, meaning they can be
+run repeatedly without recreating existing accounts and groups.
